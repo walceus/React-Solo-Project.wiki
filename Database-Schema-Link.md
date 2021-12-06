@@ -1,0 +1,1 @@
+# [Database Schema Page](https://github.com/walceus/React-Solo-Project/wiki/Database-Schema)
